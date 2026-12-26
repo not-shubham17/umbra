@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">UMBRA</string>
+    <string name="notification_listener_label">UMBRA Dynamic Island</string>
+</resources>
